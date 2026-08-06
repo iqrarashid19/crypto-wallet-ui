@@ -87,9 +87,45 @@ flutter run
 
 ## 📸 Screenshots
 
-> Screenshots will be added soon.
+### 🚀 Splash Screen
+
+![Splash Screen](screenshots/splash_screen.png)
 
 ---
+
+### 🔐 Login Screen
+
+![Login Screen](screenshots/login_screen.png)
+
+---
+
+### 📝 Signup Screen
+
+![Signup Screen](screenshots/signup_screen.png)
+
+---
+
+### 🏠 Home Screen
+
+![Home Screen](screenshots/home_screen.png)
+
+---
+
+### 💸 Send Money Screen
+
+![Send Money Screen](screenshots/send_money_screen.png)
+
+---
+
+### 🔒 PIN Verification Screen
+
+![PIN Verification Screen](screenshots/pin_verification_screen.png)
+
+---
+
+### 👤 Profile Screen
+
+![Profile Screen](screenshots/profile_screen.png)
 
 ## 🔥 Firebase Services
 
