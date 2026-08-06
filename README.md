@@ -89,43 +89,43 @@ flutter run
 
 ### 🚀 Splash Screen
 
-![Splash Screen](screenshots/splash_screen.png)
+![Splash Screen](screenshots/splash_screen.jpeg)
 
 ---
 
 ### 🔐 Login Screen
 
-![Login Screen](screenshots/login_screen.png)
+![Login Screen](screenshots/login_screen.jpeg)
 
 ---
 
 ### 📝 Signup Screen
 
-![Signup Screen](screenshots/signup_screen.png)
+![Signup Screen](screenshots/signup_screen.jpeg)
 
 ---
 
 ### 🏠 Home Screen
 
-![Home Screen](screenshots/home_screen.png)
+![Home Screen](screenshots/home_screen.jpeg)
 
 ---
 
 ### 💸 Send Money Screen
 
-![Send Money Screen](screenshots/send_money_screen.png)
+![Send Money Screen](screenshots/send_money_screen.jpeg)
 
 ---
 
 ### 🔒 PIN Verification Screen
 
-![PIN Verification Screen](screenshots/pin_verification_screen.png)
+![PIN Verification Screen](screenshots/pin_verification_screen.jpeg)
 
 ---
 
 ### 👤 Profile Screen
 
-![Profile Screen](screenshots/profile_screen.png)
+![Profile Screen](screenshots/profile_screen.jpeg)
 
 ## 🔥 Firebase Services
 
